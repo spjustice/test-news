@@ -1,0 +1,10 @@
+html {
+  font-family: Lato;
+  color: var(--color-black)
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
